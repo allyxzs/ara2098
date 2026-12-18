@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" role="img" aria-label="Future timeline uncertainty fan">
+<rect width="880" height="520" fill="#160a1c"/>
+<text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#fdf4ff">ARA 2098 — Timeline uncertainty fan</text>
+<line x1="357.8" y1="70" x2="357.8" y2="470" stroke="#4a2545" stroke-width="1"/>
+<text x="341.8" y="492" font-family="monospace" font-size="13" fill="#f0abfc">2030</text>
+<line x1="502.2" y1="70" x2="502.2" y2="470" stroke="#4a2545" stroke-width="1"/>
+<text x="486.2" y="492" font-family="monospace" font-size="13" fill="#f0abfc">2040</text>
+<line x1="646.7" y1="70" x2="646.7" y2="470" stroke="#4a2545" stroke-width="1"/>
+<text x="630.7" y="492" font-family="monospace" font-size="13" fill="#f0abfc">2050</text>
+<line x1="791.1" y1="70" x2="791.1" y2="470" stroke="#4a2545" stroke-width="1"/>
+<text x="775.1" y="492" font-family="monospace" font-size="13" fill="#f0abfc">2060</text>
+<text x="36" y="97" font-family="monospace" font-size="13" fill="#fae8ff">Grid batteries cheaper than gas pe</text>
+<rect x="314.4" y="83" width="86.7" height="18" rx="9" fill="#e879f9" opacity="0.35"/>
+<circle cx="343.3" cy="92" r="8" fill="#e879f9" stroke="#ffffff" stroke-width="2"/>
+<text x="411.1" y="97" font-family="monospace" font-size="13" fill="#f0abfc">2029 · 71%</text>
+<text x="36" y="143" font-family="monospace" font-size="13" fill="#fae8ff">AI tutors as default homework help</text>
+<rect x="314.4" y="129" width="115.6" height="18" rx="9" fill="#e879f9" opacity="0.35"/>
+<circle cx="357.8" cy="138" r="8" fill="#e879f9" stroke="#ffffff" stroke-width="2"/>
+<text x="440.0" y="143" font-family="monospace" font-size="13" fill="#f0abfc">2030 · 74%</text>
+<text x="36" y="189" font-family="monospace" font-size="13" fill="#fae8ff">Robotaxis in most large cities</text>
+<rect x="328.9" y="175" width="144.4" height="18" rx="9" fill="#e879f9" opacity="0.35"/>
+<circle cx="386.7" cy="184" r="8" fill="#e879f9" stroke="#ffffff" stroke-width="2"/>
+<text x="483.3" y="189" font-family="monospace" font-size="13" fill="#f0abfc">2032 · 66%</text>
+<text x="36" y="235" font-family="monospace" font-size="13" fill="#fae8ff">Blood test screens 20 cancers</text>
+<rect x="328.9" y="221" width="173.3" height="18" rx="9" fill="#e879f9" opacity="0.35"/>
+<circle cx="401.1" cy="230" r="8" fill="#e879f9" stroke="#ffffff" stroke-width="2"/>
+<text x="512.2" y="235" font-family="monospace" font-size="13" fill="#f0abfc">2033 · 63%</text>
+<text x="36" y="281" font-family="monospace" font-size="13" fill="#fae8ff">Home robot in 1 in 10 homes</text>
+<rect x="343.3" y="267" width="187.8" height="18" rx="9" fill="#e879f9" opacity="0.35"/>
+<circle cx="415.6" cy="276" r="8" fill="#e879f9" stroke="#ffffff" stroke-width="2"/>
+<text x="541.1" y="281" font-family="monospace" font-size="13" fill="#f0abfc">2034 · 58%</text>
+<text x="36" y="327" font-family="monospace" font-size="13" fill="#fae8ff">Permanent crewed Moon base</text>
+<rect x="357.8" y="313" width="216.7" height="18" rx="9" fill="#e879f9" opacity="0.35"/>
+<circle cx="444.4" cy="322" r="8" fill="#e879f9" stroke="#ffffff" stroke-width="2"/>
+<text x="584.4" y="327" font-family="monospace" font-size="13" fill="#f0abfc">2036 · 52%</text>
+<text x="36" y="373" font-family="monospace" font-size="13" fill="#fae8ff">Lab-grown meat at price parity</text>
+<rect x="357.8" y="359" width="288.9" height="18" rx="9" fill="#e879f9" opacity="0.35"/>
+<circle cx="473.3" cy="368" r="8" fill="#e879f9" stroke="#ffffff" stroke-width="2"/>
+<text x="656.7" y="373" font-family="monospace" font-size="13" fill="#f0abfc">2038 · 45%</text>
+<text x="36" y="419" font-family="monospace" font-size="13" fill="#fae8ff">Four-day week in half of office jo</text>
+<rect x="386.7" y="405" width="404.4" height="18" rx="9" fill="#e879f9" opacity="0.35"/>
+<circle cx="531.1" cy="414" r="8" fill="#e879f9" stroke="#ffffff" stroke-width="2"/>
+<text x="801.1" y="419" font-family="monospace" font-size="13" fill="#f0abfc">2042 · 38%</text>
+</svg>

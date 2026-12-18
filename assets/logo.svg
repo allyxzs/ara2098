@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 2098 logo">
+<rect width="240" height="240" rx="52" fill="#160a1c"/>
+<path d="M36 196 L204 60 L204 196 Z" fill="#e879f9" opacity="0.22"/>
+<rect x="52" y="72" width="120" height="20" rx="10" fill="#e879f9" opacity="0.45"/>
+<rect x="52" y="112" width="152" height="20" rx="10" fill="#e879f9" opacity="0.45"/>
+<rect x="52" y="152" width="96" height="20" rx="10" fill="#e879f9" opacity="0.45"/>
+<circle cx="112" cy="82" r="13" fill="#e879f9" stroke="#ffffff" stroke-width="4"/>
+<circle cx="148" cy="122" r="13" fill="#f0abfc" stroke="#ffffff" stroke-width="4"/>
+<circle cx="92" cy="162" r="13" fill="#a855f7" stroke="#ffffff" stroke-width="4"/>
+<text x="36" y="226" font-family="monospace" font-size="22" font-weight="700" fill="#fdf4ff">2098</text>
+</svg>
