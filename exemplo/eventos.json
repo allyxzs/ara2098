@@ -1,0 +1,76 @@
+{
+  "events": [
+    {
+      "title": "Home robot in 1 in 10 homes",
+      "domain": "robots",
+      "earliest": 2029,
+      "likely": 2034,
+      "latest": 2042,
+      "confidence": 58,
+      "evidence": 3
+    },
+    {
+      "title": "Robotaxis in most large cities",
+      "domain": "cities",
+      "earliest": 2028,
+      "likely": 2032,
+      "latest": 2038,
+      "confidence": 66,
+      "evidence": 4
+    },
+    {
+      "title": "AI tutors as default homework help",
+      "domain": "ai",
+      "earliest": 2027,
+      "likely": 2030,
+      "latest": 2035,
+      "confidence": 74,
+      "evidence": 4
+    },
+    {
+      "title": "Grid batteries cheaper than gas peakers",
+      "domain": "energy",
+      "earliest": 2027,
+      "likely": 2029,
+      "latest": 2033,
+      "confidence": 71,
+      "evidence": 4
+    },
+    {
+      "title": "Lab-grown meat at price parity",
+      "domain": "climate",
+      "earliest": 2030,
+      "likely": 2038,
+      "latest": 2050,
+      "confidence": 45,
+      "evidence": 2
+    },
+    {
+      "title": "Permanent crewed Moon base",
+      "domain": "space",
+      "earliest": 2030,
+      "likely": 2036,
+      "latest": 2045,
+      "confidence": 52,
+      "evidence": 3
+    },
+    {
+      "title": "Blood test screens 20 cancers",
+      "domain": "health",
+      "earliest": 2028,
+      "likely": 2033,
+      "latest": 2040,
+      "confidence": 63,
+      "evidence": 3
+    },
+    {
+      "title": "Four-day week in half of office jobs",
+      "domain": "work",
+      "earliest": 2032,
+      "likely": 2042,
+      "latest": 2060,
+      "confidence": 38,
+      "evidence": 2
+    }
+  ]
+}
